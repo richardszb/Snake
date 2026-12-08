@@ -1,0 +1,5 @@
+target/
+snake.db
+nbproject/private/
+.idea/
+*.iml
